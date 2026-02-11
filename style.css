@@ -1,0 +1,77 @@
+body {
+  text-align: center;
+  font-family: serif;
+  background: radial-gradient(circle at center, #1a1a1a, #000);
+  color: #d4af37;
+  overflow-x: hidden;
+}
+
+.title {
+  letter-spacing: 4px;
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  0% { text-shadow: 0 0 5px #d4af37; }
+  50% { text-shadow: 0 0 20px #d4af37; }
+  100% { text-shadow: 0 0 5px #d4af37; }
+}
+
+.wheel-container {
+  position: relative;
+  width: 520px;
+  margin: 30px auto;
+}
+
+canvas {
+  border-radius: 50%;
+  background: #111;
+  box-shadow: 0 0 40px black, 0 0 80px #000 inset;
+}
+
+.arrow {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-bottom: 36px solid #d4af37;
+}
+
+button {
+  padding: 14px 40px;
+  font-size: 18px;
+  border: 1px solid #d4af37;
+  background: black;
+  color: #d4af37;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #d4af37;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+  min-height: 30px;
+}
+
+/* вспышка */
+#flash {
+  position: absolute;
+  inset: 0;
+  background: white;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* частицы */
+#particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
